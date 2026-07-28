@@ -16,6 +16,9 @@ const choices = {
   2: 'scissors'
 }
 
+let humanScore = 0;
+let computerScore = 0;
+
 const getComputerChoice = () => choices[Math.floor(Math.random() * 3)]
 
 const getHumanChoice = () => {
