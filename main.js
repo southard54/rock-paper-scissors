@@ -16,7 +16,7 @@ const choices = {
   2: 'scissors'
 }
 
-let humanScore = 0;
+let userScore = 0;
 let computerScore = 0;
 
 const getComputerChoice = () => choices[Math.floor(Math.random() * 3)]
@@ -24,5 +24,29 @@ const getComputerChoice = () => choices[Math.floor(Math.random() * 3)]
 const getHumanChoice = () => {
   const choice = prompt('Make a selection (rock, paper or scissors')
   return choice
+}
+
+const playRound = (userChoice, computerChoice) => {
+  let lowerUserChoice = userChoice.toLowerCase();
+  if (lowerUserChoice === computerChoice) return
+  if (lowerUserChoice === 'rock') {
+    if (computerChoice === 'paper') {
+      computerScore += 1
+    } else if (computerChoice = 'scissors') {
+      userScore += 1;
+    }
+  } else if (lowerUserChoice === 'paper') {
+    if (computerChoice === 'scissors') {
+      computerScore += 1
+    } else if (computerChoice = 'rock') {
+      userScore += 1;
+    }
+  } else if (lowerUserChoice === 'scissors') {
+    if (computerChoice === 'rock') {
+      computerScore += 1
+    } else if (computerChoice = 'paper') {
+      userScore += 1;
+    }
+  }
 }
 
