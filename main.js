@@ -18,3 +18,8 @@ const choices = {
 
 const getComputerChoice = () => choices[Math.floor(Math.random() * 3)]
 
+const getHumanChoice = () => {
+  const choice = prompt('Make a selection (rock, paper or scissors')
+  return choice
+}
+
