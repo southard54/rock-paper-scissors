@@ -50,3 +50,23 @@ const playRound = (userChoice, computerChoice) => {
   }
 }
 
+const playGame = () => {
+  for (i = 0; i < 5; i++) {
+    const computerChoice = getComputerChoice()
+    const playerChoice = getHumanChoice()
+
+    console.log('Round ', i + 1)
+    playRound(playerChoice, computerChoice)
+    console.log('Player: ', userScore)
+    console.log(playerChoice)
+
+    console.log('Computer: ', computerScore)
+    console.log(computerChoice)
+    console.log(' ')
+  }
+  console.log('FINAL SCORES')
+  console.log('Player: ', userScore)
+  console.log('Computer: ', computerScore)
+}
+
+playGame()
